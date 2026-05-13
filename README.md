@@ -1,5 +1,5 @@
 # Camerappka
-<!-- ![SSC26 Winner](https://github.com/user-attachments/assets/ce3cdf13-ab44-4129-b8c4-c51d2925c5db) -->
+![SSC26 Winner](https://github.com/user-attachments/assets/ce3cdf13-ab44-4129-b8c4-c51d2925c5db)
 
 An app specially designed for the Jagiellonian University’s academic choir, Camerata Jagellonica.
 
